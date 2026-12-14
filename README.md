@@ -77,7 +77,9 @@ Start a new session, type `/mcp`, choose sharedlayers, then Authenticate.
 
 ### Claude on the web and desktop
 
-Customize > Connectors > **Add custom connector**, enter `https://sharedlayers.com/mcp`, and if asked how Claude identifies itself, choose **Register automatically**. Then Connect, sign in and select Allow.
+SharedLayers is in Claude's connectors directory: Customize > Connectors, search for SharedLayers, select **Connect to Claude** (or **Add**), then sign in and select Allow.
+
+To add it by its address instead: Customize > Connectors > **Add custom connector**, enter `https://sharedlayers.com/mcp`, and if asked how Claude identifies itself, choose **Register automatically**.
 
 ### Any other MCP app
 
