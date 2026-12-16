@@ -48,7 +48,9 @@ When Cursor asks you to sign in to sharedlayers, sign in to SharedLayers and sel
 
 ### ChatGPT
 
-Go to Plugins, select **+**, then **Add custom MCP server**. Name it SharedLayers, enter `https://sharedlayers.com/mcp`, choose OAuth, create it, then sign in and select Allow. In a chat, type `@` and pick SharedLayers. Whether you can add a custom MCP server depends on your ChatGPT plan.
+SharedLayers is in ChatGPT's plugin directory: open Plugins (chatgpt.com/plugins), search for SharedLayers, select **Install plugin**, then Connect, sign in and select Allow. In a chat, type `@` and pick SharedLayers.
+
+To add it by its address instead: Plugins > **+** > **Add custom MCP server**, name it SharedLayers, enter `https://sharedlayers.com/mcp` and choose OAuth.
 
 ### Codex
 
@@ -57,7 +59,7 @@ codex mcp add sharedlayers --url https://sharedlayers.com/mcp
 codex mcp login sharedlayers
 ```
 
-The CLI, app and IDE extension share this setup.
+The CLI, app and IDE extension share this setup. Installed SharedLayers in ChatGPT? Codex signed in with the same ChatGPT account can use it too (`/plugins` in the CLI), though not in the IDE extension.
 
 ### Gemini CLI
 
